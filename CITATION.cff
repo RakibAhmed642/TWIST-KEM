@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use TWIST-KEM or reference the Involution-Folding Attack on dihedral group-ring LWE, please cite this repository."
+title: "TWIST-KEM: Post-Quantum Key Encapsulation Research Suite (v1 - v4)"
+version: "4.0.0"
+date-released: "2026-12-11"
+license: MIT
+type: software
+keywords:
+  - post-quantum cryptography
+  - key encapsulation mechanism
+  - module-lwe
+  - cryptanalysis
+  - constant-time C
+  - number theoretic transform
+authors:
+  - name: "TWIST-KEM Research Contributors"

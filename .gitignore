@@ -1,0 +1,25 @@
+# Compiled binaries
+src/v4_c/bench_v4
+src/v3_c/bench_c
+*.o
+*.so
+*.a
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+Algorithm,Implementation,PK_B,SK_B,CT_B,Exact_DFR,Quant_CoreSVP_Bits,KG_ms,Enc_ms,Dec_ms,Dec_Ops_s,Formal_WC_Proof
+TWIST-v4-512,Constant-Time C11 (Full-NTT q=7681),864,1760,864,2^-223.7,105.2,0.0402,0.0482,0.0581,17198.4,Langlois-Stehle 2015 (asymp.)
+TWIST-v4-768,Constant-Time C11 (Full-NTT q=7681),1280,2592,1216,2^-201.0,167.5,0.0653,0.0743,0.0876,11421.7,Langlois-Stehle 2015 (asymp.)
+TWIST-v4-1024,Constant-Time C11 (Full-NTT q=7681),1696,3424,1568,2^-208.7,228.4,0.0899,0.1021,0.1184,8444.3,Langlois-Stehle 2015 (asymp.)
+TWIST-v3-512 (BROKEN),Constant-Time C11 (Dihedral q=3329),800,1632,768,2^-139.1,50.4 (Folded),0.036,0.0384,0.0457,21892.5,NO (Involution-Folding Break)
+TWIST-v3-768 (BROKEN),Constant-Time C11 (Dihedral q=3329),1184,2400,1088,2^-165.2,78.7 (Folded),0.059,0.0588,0.0687,14548.6,NO (Involution-Folding Break)
+TWIST-v3-1024 (WEAK),Constant-Time C11 (Dihedral q=3329),1568,3168,1568,2^-175.2,112.4 (Folded),0.0914,0.0887,0.1028,9728.7,NO (Involution-Folding Break)
+ML-KEM-1024,NIST FIPS 203 (ISO 2026),1568,3168,1568,2^-174.8,Cat 5 (~230+),Ref,Ref,Ref,Ref,Langlois-Stehle 2015 (asymp.)
+FrodoKEM-1344,ISO/IEC 18033-2 (2026),21520,43088,21696,2^-252.5,223.0,Ref,Ref,Ref,Ref,Regev Plain-LWE (Direct)
+Classic McEliece 8192128,ISO/IEC 18033-2 (2026),1357824,14120,208,0,Cat 5 (ISD),Ref,Ref,Ref,Ref,48-yr Binary Goppa (Unbroken)
+RSA-4096-OAEP,OpenSSL C/AVX-512,550,2373,512,0,0 (Shor),2207.6122,0.0864,4.3827,228.2,None (Broken by Shor)
